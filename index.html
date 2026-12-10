@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Creator Pack 1 — License-Free Kids Tunes for Content Creators</title>
+<meta name="description" content="5 original, license-free kids tunes for YouTube creators. 60s loops, 30s cuts, 20s ringtones. No Content ID claims. Videos published while subscribed stay cleared forever.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23d6ff3d'/%3E%3Crect x='3' y='10' width='3' height='5' rx='1.5' fill='%2308080a'/%3E%3Crect x='8' y='6' width='3' height='13' rx='1.5' fill='%2308080a'/%3E%3Crect x='13' y='8' width='3' height='9' rx='1.5' fill='%2308080a'/%3E%3Crect x='18' y='4' width='3' height='16' rx='1.5' fill='%2308080a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#1E1E33; --panel:#2B2B47; --panel-2:#34345A; --line:#4A4A72; --line-bright:#FFB703;
+  --ink:#FFF8E7; --muted:#B9B9D4; --lime:#D6FF3D; --magenta:#FF6B9D; --cyan:#4FC3F7;
+  --sunny:#FFD93D; --orange:#FF9F1C; --purple:#9B5DE5;
+  --mono:'Baloo 2','Fredoka',sans-serif;
+  --sans:'Baloo 2','Fredoka','Comic Sans MS',sans-serif;
+  --disp:'Fredoka','Baloo 2',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background-color:#1E1E33;background-image:linear-gradient(135deg,#1B1B30,#232344 40%,#1E2A4A 75%,#1B1B30),radial-gradient(rgba(255,255,255,.07) 2.5px, transparent 2.5px),radial-gradient(rgba(255,217,61,.09) 2.5px, transparent 2.5px);background-size:300% 300%,56px 56px,56px 56px;background-position:0% 0%,0 0,28px 28px;animation:bgDrift 16s ease-in-out infinite alternate;color:var(--ink);font-family:var(--sans);line-height:1.55;overflow-x:hidden;padding-bottom:84px;-webkit-font-smoothing:antialiased;font-size:17px}
+::selection{background:var(--sunny);color:#2B2D42}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#232344}
+::-webkit-scrollbar-thumb{background:#FFB703;border:2px solid #232344;border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--magenta)}
+.grain{position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.02;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ticker{position:sticky;top:0;z-index:50;overflow:hidden;background:var(--sunny);border-bottom:3px solid #2B2D42;border-radius:0 0 18px 18px}
+.ticker-track{display:flex;width:max-content;animation:marquee 46s linear infinite}
+.ticker-half{display:flex;gap:52px;padding:9px 52px 9px 0}
+.ticker-half span{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#2B2D42;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.ticker-half span b{color:#D6336C;font-weight:800}
+.ticker-half span .hl{color:var(--magenta)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.wrap{max-width:1460px;margin:0 auto;padding:0 32px}
+.masthead{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;padding:30px 0 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand-mark{width:52px;height:52px;background:var(--magenta);border-radius:16px;border:3px solid var(--ink);display:grid;place-items:center;margin-bottom:14px;transform:rotate(-6deg);box-shadow:5px 5px 0 var(--sunny);transition:transform .25s ease}
+.brand-mark svg{width:26px;height:26px;display:block}
+.brand-mark:hover{transform:rotate(0deg) scale(1.05)}
+.brand h1{font-family:var(--disp);font-weight:700;font-size:clamp(52px,8.6vw,124px);line-height:.85;letter-spacing:.01em;white-space:nowrap;color:var(--ink)}
+.brand h1 .slash{color:var(--magenta)}
+.brand h1 .outline{color:var(--cyan);-webkit-text-stroke:0}
+.tagline{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+.tagline b{color:var(--lime)}
+.on-air{display:flex;flex-direction:column;align-items:flex-end;gap:12px;padding-bottom:6px}
+.on-air-top{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--magenta);animation:blink 1.4s infinite}
+@keyframes blink{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,45,120,.6)}50%{opacity:.35;box-shadow:0 0 0 6px rgba(255,45,120,0)}}
+.vu{display:flex;align-items:flex-end;gap:3px;height:34px}
+.vu i{width:5px;height:100%;background:var(--lime);transform-origin:bottom;border-radius:1px;animation:vu 1s ease-in-out infinite alternate}
+@keyframes vu{0%{transform:scaleY(.15);opacity:.4}100%{transform:scaleY(1);opacity:1}}
+.clock{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.rail{display:flex;align-items:center;gap:6px;padding:14px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.rail a{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:9px 16px;border:2px solid transparent;border-radius:999px;transition:.18s}
+.rail a:hover{color:var(--ink);border-color:var(--line-bright)}
+.rail a.active{color:#2B2D42;background:var(--sunny);border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.rail .spacer{flex:1}
+.rail .cta{color:#fff;background:var(--magenta);border:2px solid var(--ink);font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.rail .cta:hover{background:#FF4D8A;color:#fff;transform:translateY(-2px)}
+.hero{position:relative;padding:56px 0 0;border-bottom:1px solid var(--line);overflow:hidden}
+.hero-ghost{position:absolute;top:8px;right:-10px;font-family:var(--disp);font-weight:700;font-size:clamp(120px,20vw,300px);line-height:.7;color:#FFE9A8;pointer-events:none;user-select:none;letter-spacing:-.02em}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:2}
+.eyebrow{font-family:var(--mono);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#D6336C;margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:'🌈';width:auto;height:auto;background:transparent;font-size:18px}
+.hero h2{font-family:var(--disp);font-size:clamp(46px,6.4vw,92px);line-height:.92;letter-spacing:.01em;font-weight:700;color:var(--ink)}
+.hero h2 .pink{color:var(--magenta)}
+.hero h2 .outline{color:var(--cyan)}
+.hero p{max-width:520px;margin-top:24px;font-size:17px;color:#D8D8EA;line-height:1.7}
+.hero p b{color:#D6336C;font-weight:700}
+.hero-cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{font-family:var(--mono);font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:15px 26px;border:3px solid var(--ink);border-radius:999px;color:#2B2D42;background:#fff;cursor:pointer;transition:.2s;box-shadow:4px 4px 0 var(--ink);display:inline-flex;align-items:center;gap:10px}
+.btn:hover{transform:translate(-1px,-2px);box-shadow:5px 6px 0 var(--ink)}
+.btn-fill{background:var(--sunny);border-color:var(--ink);color:#2B2D42}
+.btn-fill:hover{background:#FFE066;box-shadow:5px 6px 0 var(--ink)}
+.hero-stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap;border-top:1px dashed var(--line-bright);padding-top:22px}
+.hero-stats div{display:flex;flex-direction:column;gap:2px}
+.hero-stats .n{font-family:var(--disp);font-weight:700;font-size:34px;line-height:1;color:var(--ink)}
+.hero-stats .l{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.disc-wrap{position:relative;display:grid;place-items:center;min-height:440px;margin-top:36px;z-index:36}
+.orbit{position:absolute;width:400px;height:400px;border-radius:50%;border:1px dashed var(--line-bright);animation:spin 34s linear infinite}
+.orbit::before{content:'';position:absolute;top:-5px;left:50%;width:9px;height:9px;background:var(--magenta);border-radius:50%;transform:translateX(-50%);box-shadow:0 0 14px var(--magenta)}
+.orbit::after{content:'';position:absolute;bottom:-5px;left:50%;width:7px;height:7px;background:var(--lime);border-radius:50%;transform:translateX(-50%)}
+.disc{width:300px;height:300px;cursor:pointer;border-radius:50%;position:relative;background:repeating-radial-gradient(circle at 50% 50%,#15151c 0 2px,#0a0a0f 2px 5px);border:1px solid #2a2a34;box-shadow:0 0 80px rgba(214,255,61,.1),inset 0 0 50px rgba(0,0,0,.9);display:grid;place-items:center;animation:spin 9s linear infinite}
+.disc::before{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,rgba(255,255,255,.05) 40deg,transparent 90deg)}
+.disc-label{width:104px;height:104px;border-radius:50%;background:var(--sunny);color:#2B2D42;border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.1em;position:relative;z-index:2;box-shadow:0 0 0 6px #fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+.disc-caption{position:absolute;bottom:24px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+.disc-caption b{color:var(--lime)}
+.spectrum{display:flex;align-items:flex-end;gap:3px;height:120px;margin-top:52px;padding-top:0;border-top:1px solid var(--line)}
+.spectrum i{flex:1;height:100%;transform-origin:bottom;border-radius:1px 1px 0 0;background:linear-gradient(180deg,var(--magenta) 0%,var(--sunny) 55%,var(--cyan) 100%);border-radius:99px 99px 0 0;animation:bar 1s ease-in-out infinite alternate}
+@keyframes bar{0%{transform:scaleY(.08);opacity:.3}100%{transform:scaleY(1);opacity:1}}
+.sec-head{display:flex;align-items:center;gap:16px;margin:52px 0 20px}
+.sec-head .idx{font-family:var(--mono);font-size:12px;font-weight:800;color:#D6336C;letter-spacing:.08em;white-space:nowrap}
+.sec-head h3{font-family:var(--disp);font-size:32px;letter-spacing:.02em;font-weight:700;white-space:nowrap;color:var(--ink)}
+.sec-head .rule{flex:1;height:1px;background:repeating-linear-gradient(90deg,var(--line-bright) 0 6px,transparent 6px 12px)}
+.sec-head a{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;transition:.2s}
+.sec-head a:hover{color:var(--lime)}
+.station-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.station{position:relative;display:flex;flex-direction:column;gap:9px;padding:22px;background:var(--panel);border:3px solid var(--ink);border-radius:24px;min-height:168px;overflow:hidden;transition:.22s;box-shadow:5px 5px 0 var(--line)}
+.station::after{content:'↗';position:absolute;top:16px;right:18px;font-size:15px;color:var(--muted);transition:.22s}
+.station:hover{background:var(--sunny);border-color:var(--ink);color:#2B2D42;transform:translateY(-4px) rotate(-1deg);box-shadow:7px 9px 0 var(--ink)}
+.station:hover::after{color:#08080a;transform:translate(2px,-2px)}
+.st-num{font-family:var(--disp);font-weight:700;font-size:36px;line-height:.9;color:var(--magenta);transition:.22s}
+.station:hover .st-num{color:#2B2D42}
+.st-name{font-size:13.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.st-desc{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);transition:.22s}
+.station:hover .st-desc,.station:hover .st-live{color:rgba(8,8,10,.62)}
+.st-bar{height:3px;background:var(--line-bright);margin-top:auto;transition:.22s}
+.st-bar i{display:block;height:100%;background:var(--magenta);transition:.22s}
+.station:hover .st-bar{background:rgba(8,8,10,.18)}
+.station:hover .st-bar i{background:#08080a}
+.st-live{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:.22s}
+.main-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:36px;margin-top:8px}
+.panel{position:relative;background:var(--panel);border:3px solid var(--ink);border-radius:24px;box-shadow:5px 5px 0 var(--line)}
+.panel::before,.panel::after{display:none}
+.panel::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.panel::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.tracklist-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.tracklist-head b{color:var(--ink)}
+.track{display:grid;grid-template-columns:52px 1fr auto auto 34px;align-items:center;gap:18px;padding:18px;position:relative;border-bottom:1px solid var(--line);transition:.18s;cursor:pointer}
+.track:last-child{border-bottom:0}
+.track::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--lime);transform:scaleY(0);transition:.2s}
+.track:hover{background:var(--panel-2)}
+.track:hover::before{transform:scaleY(1)}
+.track-num{font-family:var(--mono);font-size:11.5px;color:var(--muted);transition:.18s}
+.track:hover .track-num{color:var(--lime)}
+.track-title{font-size:14.5px;font-weight:500;line-height:1.35}
+.track-meta{display:flex;gap:12px;margin-top:6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.track-meta .author{color:#9a9aa8}
+.track-tag{font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border:2px solid var(--ink);border-radius:999px;color:var(--muted);white-space:nowrap;transition:.18s;background:#2E2E4E}
+.track:hover .track-tag{border-color:var(--line-bright);color:#c8c8d2}
+.track-tag.hot{color:var(--magenta);border-color:rgba(255,45,120,.42)}
+.track-tag.live{color:var(--cyan);border-color:rgba(34,230,255,.35)}
+.track-stats{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-align:right;white-space:nowrap}
+.track-play{width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:var(--sunny);display:grid;place-items:center;font-size:11px;color:#2B2D42;transition:.2s}
+.track:hover .track-play{background:var(--lime);border-color:var(--lime);color:#08080a;transform:scale(1.08)}
+.side{display:flex;flex-direction:column;gap:20px}
+.card{padding:20px}
+.card-title{font-family:var(--mono);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.card-title::before{content:'';width:5px;height:5px;background:var(--lime);border-radius:50%}
+.price{font-family:var(--disp);font-weight:700;font-size:56px;line-height:.9;color:#D6336C}
+.price small{font-size:20px;color:var(--ink)}
+.price-note{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-top:10px;line-height:1.7}
+.check{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:#c8c8d2}
+.check li::before{content:'✓ ';color:var(--lime);font-weight:700}
+.info-list{display:flex;flex-direction:column;gap:0}
+.info-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.info-row:last-child{border-bottom:0}
+.info-row span:first-child{color:var(--muted)}
+.info-row span:last-child{color:var(--ink);font-weight:600}
+.info-row .up{color:var(--lime)}
+footer{margin-top:60px;padding:28px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+footer a{transition:.2s}
+footer a:hover{color:var(--lime)}
+.footer-links{display:flex;gap:22px;flex-wrap:wrap}
+.playerbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;align-items:center;gap:18px;padding:12px 20px;background:#2E2E4E;color:var(--ink);border:3px solid var(--ink);border-radius:999px;box-shadow:5px 5px 0 var(--ink)}
+.pb-btn{width:44px;height:44px;border-radius:50%;background:var(--magenta);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-size:13px;cursor:pointer;transition:.2s;flex-shrink:0;padding-left:3px}
+.pb-btn:hover{transform:scale(1.08) rotate(-4deg)}
+.pb-info{display:flex;flex-direction:column;gap:2px;min-width:0;max-width:420px}
+.pb-label{font-family:var(--mono);font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--magenta)}
+.pb-title{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .35s}
+.pb-progress{flex:1;height:2px;background:var(--line-bright);position:relative;overflow:hidden;min-width:60px;cursor:pointer}
+.pb-progress i{position:absolute;inset:0 auto 0 0;width:0%;background:var(--lime)}
+.pb-time{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.pb-live{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta);display:flex;align-items:center;gap:7px;white-space:nowrap}
+.pb-live::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--magenta);animation:blink 1.4s infinite}
+@media (max-width:1080px){.hero-grid{grid-template-columns:1fr;gap:40px}.disc-wrap{min-height:360px;order:-1}.main-grid{grid-template-columns:1fr;gap:28px}.station-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.wrap{padding:0 18px}.brand h1{white-space:normal;font-size:clamp(44px,13vw,72px)}.on-air{align-items:flex-start}.station-grid{grid-template-columns:1fr}.track{grid-template-columns:36px 1fr 30px;gap:12px;padding:16px 14px}.track-tag,.track-stats{display:none}.hero-stats{gap:22px}.playerbar{padding:10px 16px;gap:12px}.pb-progress,.pb-time{display:none}.pb-info{max-width:none;flex:1}.disc{width:220px;height:220px}.orbit{width:300px;height:300px}.spectrum{height:80px}}
+@media (max-width:420px){.sec-head h3{font-size:22px}.hero h2{font-size:44px}}
+
+/* --- cute friends --- */
+.friends{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.friend{background:#2E2E4E;border:3px solid var(--ink);color:var(--ink);border-radius:24px;box-shadow:5px 5px 0 var(--line);padding:14px 10px;width:150px;text-align:center}
+.friend img{width:120px;height:120px;object-fit:contain;display:block;margin:0 auto}
+.friend b{display:block;font-family:var(--mono);font-size:12px;font-weight:800;margin-top:8px}
+.friend span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.floaty{animation:floaty 3s ease-in-out infinite}
+.disc-friend{position:absolute;width:90px;height:90px;object-fit:contain;z-index:3}
+.disc-friend.left{left:-10px;top:10px}
+.disc-friend.right{right:-5px;bottom:40px}
+.hero-friend{width:110px;height:110px;object-fit:contain;vertical-align:middle}
+@keyframes bgDrift{from{background-position:0% 0%,0 0,28px 28px}to{background-position:100% 100%,56px 28px,84px 56px}}
+
+/* --- interactive disc --- */
+.disc-rotator{position:relative;display:grid;place-items:center;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.disc-rotator:active{cursor:grabbing}
+.disc{transition:box-shadow .4s ease, transform .25s ease}
+.disc:hover{transform:scale(1.03)}
+.disc.playing{animation-duration:2.2s;box-shadow:0 0 60px rgba(255,217,61,.65),0 0 110px rgba(255,107,157,.45),inset 0 0 50px rgba(0,0,0,.9)}
+.disc-hint{position:absolute;bottom:0;left:0;right:0;font-family:var(--mono);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+/* --- dim the lights --- */
+#lightsOverlay{position:fixed;inset:0;background:rgba(8,8,20,.45);opacity:0;pointer-events:none;transition:opacity .6s ease;z-index:35}
+body.lights-dim #lightsOverlay{opacity:1}
+body.lights-dim .hero{position:relative;z-index:36}
+body.lights-dim .disc{box-shadow:0 0 70px rgba(255,217,61,.8),0 0 130px rgba(255,107,157,.55),0 0 180px rgba(79,195,247,.4),inset 0 0 50px rgba(0,0,0,.9)}
+/* --- animated hero wash --- */
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,217,61,.14),rgba(255,107,157,.12),rgba(79,195,247,.14),rgba(107,203,119,.12));background-size:300% 300%;animation:washMove 12s ease-in-out infinite alternate;pointer-events:none}
+@keyframes washMove{from{background-position:0% 0%}to{background-position:100% 100%}}
+/* --- glow at the end of the page --- */
+.finale{margin-top:56px;padding:36px 24px;text-align:center;background:#2B2B47;border:3px solid var(--ink);border-radius:28px;box-shadow:5px 5px 0 var(--line)}
+.finale h3{font-family:var(--disp);font-weight:700;font-size:34px;color:var(--ink)}
+.finale p{color:#D8D8EA;max-width:520px;margin:10px auto 0}
+.finale-disc{width:150px;height:150px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle at 50% 50%,#15151c 0 2px,#0a0a0f 2px 5px);border:3px solid var(--ink);cursor:pointer;animation:spin 9s linear infinite,glowPulse 2.6s ease-in-out infinite}
+.finale-disc span{width:58px;height:58px;border-radius:50%;background:var(--sunny);border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:15px;color:#2B2D42}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 24px rgba(255,217,61,.55),0 0 60px rgba(255,107,157,.3)}50%{box-shadow:0 0 48px rgba(255,217,61,.95),0 0 120px rgba(255,107,157,.6),0 0 160px rgba(79,195,247,.45)}}
+
+/* --- DIM ANIMATED BACKGROUND --- */
+#bgAnim{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bgAnim .blob{position:absolute;width:440px;height:440px;border-radius:50%;filter:blur(90px);opacity:.38;animation:blobDrift 22s ease-in-out infinite alternate}
+#bgAnim .b1{background:#FF2D78;top:-120px;left:-80px}
+#bgAnim .b2{background:#22E6FF;bottom:-140px;right:-60px;animation-delay:-7s}
+#bgAnim .b3{background:#FFD93D;width:320px;height:320px;top:38%;left:55%;opacity:.22;animation-delay:-14s}
+@keyframes blobDrift{from{transform:translate(0,0) scale(1)}to{transform:translate(90px,60px) scale(1.15)}}
+#bgAnim .float-note{position:absolute;font-size:30px;opacity:.45;animation:riseNote 16s linear infinite}
+@keyframes riseNote{from{transform:translateY(105vh) rotate(-8deg)}to{transform:translateY(-12vh) rotate(10deg)}}
+.wrap{position:relative;z-index:1}
+.ticker{position:relative;z-index:50}
+/* --- COLORED TEXT, SLIGHT GLOW --- */
+.brand h1 .slash{color:var(--magenta);text-shadow:0 0 12px rgba(255,45,120,.75),0 0 32px rgba(255,45,120,.35)}
+.brand h1 .outline{color:var(--cyan);text-shadow:0 0 12px rgba(34,230,255,.75),0 0 32px rgba(34,230,255,.35)}
+.hero h2 .pink{color:var(--magenta);text-shadow:0 0 12px rgba(255,45,120,.75),0 0 32px rgba(255,45,120,.35)}
+.hero h2 .outline{color:var(--cyan);text-shadow:0 0 12px rgba(34,230,255,.75),0 0 32px rgba(34,230,255,.35)}
+.eyebrow{color:var(--lime);text-shadow:0 0 10px rgba(214,255,61,.65),0 0 26px rgba(214,255,61,.3)}
+.hero p b{color:var(--lime);text-shadow:0 0 10px rgba(214,255,61,.6)}
+.sec-head .idx{color:var(--lime);text-shadow:0 0 10px rgba(214,255,61,.65)}
+.st-num{color:var(--magenta);text-shadow:0 0 10px rgba(255,107,157,.7),0 0 26px rgba(255,107,157,.3)}
+.price{color:var(--magenta);text-shadow:0 0 12px rgba(255,107,157,.7),0 0 30px rgba(255,107,157,.35)}
+.disc-caption b{color:var(--lime);text-shadow:0 0 10px rgba(214,255,61,.65)}
+.finale h3{color:var(--ink);text-shadow:0 0 14px rgba(255,217,61,.55),0 0 34px rgba(255,107,157,.35)}
+/* --- Super Muse login (buttons only, no background) --- */
+.sm-login{padding:18px 0 0}
+.sm-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.sm-btn{background:transparent;background-color:transparent;border:2px solid var(--ink);color:var(--ink);font-family:var(--mono);font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:11px 24px;border-radius:999px;cursor:pointer;transition:.18s;box-shadow:none}
+.sm-btn:hover{background:rgba(255,248,231,.10);transform:translateY(-1px)}
+.sm-panel{max-width:440px;margin:14px 0 0 auto;background:var(--panel);border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--line);padding:22px;position:relative}
+.sm-panel h3{font-family:var(--disp);font-size:26px;line-height:1.1;margin-bottom:6px;color:var(--ink)}
+.sm-panel p{font-size:14px;color:var(--muted);line-height:1.6}
+.sm-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-size:16px;line-height:1;display:grid;place-items:center}
+.sm-field{margin-top:14px}
+.sm-field label{display:block;font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sm-field input{width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--panel-2);color:var(--ink);font-family:var(--sans);font-size:15px}
+.sm-field input:focus{outline:2px solid var(--sunny);outline-offset:1px;border-color:var(--sunny)}
+.sm-check{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px;line-height:1.5;color:#D8D8EA;cursor:pointer}
+.sm-check input{width:19px;height:19px;margin-top:2px;flex-shrink:0;accent-color:var(--magenta);cursor:pointer}
+.sm-terms{margin-top:12px;border:1px dashed var(--line);border-radius:12px;padding:10px 12px}
+.sm-terms summary{font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--lime);cursor:pointer}
+.sm-terms p{font-size:13px;margin-top:8px}
+.sm-submit{width:100%;margin-top:18px;font-family:var(--mono);font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px;border-radius:999px;border:3px solid var(--ink);background:var(--sunny);color:#2B2D42;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.sm-submit:disabled{opacity:.45;cursor:not-allowed;box-shadow:none;background:#8a8aa3;color:#23233a}
+.sm-switch{margin-top:14px;text-align:center;font-size:13px;color:var(--muted)}
+.sm-switch button{background:none;border:none;color:var(--lime);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:0}
+.sm-msg{margin-top:14px;font-size:14px;line-height:1.6;color:var(--ink);display:none}
+.sm-msg.show{display:block}
+.sm-welcome{display:flex;gap:12px;align-items:center;justify-content:flex-end;flex-wrap:wrap;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink)}
+@media (max-width:720px){.sm-panel{margin-left:0;max-width:none}.sm-actions{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div id="bgAnim" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><span class="float-note" style="left:6%;animation-delay:0s">🎵</span><span class="float-note" style="left:22%;animation-delay:-5s;font-size:22px">⭐</span><span class="float-note" style="left:48%;animation-delay:-9s">🎵</span><span class="float-note" style="left:71%;animation-delay:-3s;font-size:22px">⭐</span><span class="float-note" style="left:88%;animation-delay:-12s">🎵</span></div>
+<div class="grain"></div>
+
+<!-- TICKER: real pack facts only, no invented counts -->
+<div class="ticker">
+  <div class="ticker-track">
+    <div class="ticker-half">
+      <span><b>● PACK 1 LIVE</b> 5 tunes · 15 files · for YouTube</span>
+      <span><span class="hl">LICENSE-FREE</span> No samples · 100% original</span>
+      <span><b>NO CLAIM</b> We will not Content ID your videos</span>
+      <span>Videos published while subscribed stay cleared forever</span>
+      <span><b>FOR CREATORS</b> YouTube · Shorts · TikTok · Reels</span>
+      <span><span class="hl">NEW</span> Epic Adventure — beat changes every 10s</span>
+    </div>
+    <div class="ticker-half">
+      <span><b>● PACK 1 LIVE</b> 5 tunes · 15 files · for YouTube</span>
+      <span><span class="hl">LICENSE-FREE</span> No samples · 100% original</span>
+      <span><b>NO CLAIM</b> We will not Content ID your videos</span>
+      <span>Videos published while subscribed stay cleared forever</span>
+      <span><b>FOR CREATORS</b> YouTube · Shorts · TikTok · Reels</span>
+      <span><span class="hl">NEW</span> Epic Adventure — beat changes every 10s</span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- ================= SUPER MUSE LOGIN ================= -->
+  <div class="sm-login" id="superMuseLogin" aria-label="Super Muse login">
+    <div class="sm-actions" id="smActions">
+      <button type="button" class="sm-btn" id="smShowLogin">Log in</button>
+      <button type="button" class="sm-btn" id="smShowSignup">Sign up</button>
+    </div>
+
+    <div class="sm-panel" id="smLoginPanel" hidden>
+      <button type="button" class="sm-close" id="smCloseLogin" aria-label="Close login form">✕</button>
+      <h3>Super Muse — Log in</h3>
+      <p>Welcome back. Confirm below to unlock the Log in button.</p>
+      <form id="smLoginForm" novalidate>
+        <div class="sm-field">
+          <label for="smLoginEmail">Email</label>
+          <input id="smLoginEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="sm-field">
+          <label for="smLoginPassword">Password</label>
+          <input id="smLoginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Your password">
+        </div>
+        <label class="sm-check"><input type="checkbox" id="smLoginAge"> <span>I confirm I am 18 years or older.</span></label>
+        <label class="sm-check"><input type="checkbox" id="smLoginTerms"> <span>I agree to the Terms and Conditions.</span></label>
+        <div class="sm-terms">
+          <details>
+            <summary>Read Terms and Conditions</summary>
+            <p>By using Super Muse and Creator Pack 1 you agree to use the tunes only as the included license allows, not to resell or re-upload the music itself, and not to register it as your own. Videos published while subscribed stay cleared under the terms in LICENSE.txt. Keep your receipt and LICENSE.txt together.</p>
+          </details>
+        </div>
+        <button type="submit" class="sm-submit" id="smLoginSubmit" disabled>Log in</button>
+        <p class="sm-msg" id="smLoginMsg" role="status"></p>
+      </form>
+      <p class="sm-switch">No account yet? <button type="button" id="smToSignup">Sign up</button></p>
+    </div>
+
+    <div class="sm-panel" id="smSignupPanel" hidden>
+      <button type="button" class="sm-close" id="smCloseSignup" aria-label="Close sign up form">✕</button>
+      <h3>Super Muse — Sign up</h3>
+      <p>Create your account. Confirm below to unlock Create account.</p>
+      <form id="smSignupForm" novalidate>
+        <div class="sm-field">
+          <label for="smSignupName">Display name</label>
+          <input id="smSignupName" name="name" type="text" autocomplete="name" required placeholder="Your name">
+        </div>
+        <div class="sm-field">
+          <label for="smSignupEmail">Email</label>
+          <input id="smSignupEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="sm-field">
+          <label for="smSignupPassword">Password</label>
+          <input id="smSignupPassword" name="password" type="password" autocomplete="new-password" required placeholder="Choose a password">
+        </div>
+        <label class="sm-check"><input type="checkbox" id="smSignupAge"> <span>I confirm I am 18 years or older.</span></label>
+        <label class="sm-check"><input type="checkbox" id="smSignupTerms"> <span>I agree to the Terms and Conditions.</span></label>
+        <div class="sm-terms">
+          <details>
+            <summary>Read Terms and Conditions</summary>
+            <p>By using Super Muse and Creator Pack 1 you agree to use the tunes only as the included license allows, not to resell or re-upload the music itself, and not to register it as your own. Videos published while subscribed stay cleared under the terms in LICENSE.txt. Keep your receipt and LICENSE.txt together.</p>
+          </details>
+        </div>
+        <button type="submit" class="sm-submit" id="smSignupSubmit" disabled>Create account</button>
+        <p class="sm-msg" id="smSignupMsg" role="status"></p>
+      </form>
+      <p class="sm-switch">Already have an account? <button type="button" id="smToLogin">Log in</button></p>
+    </div>
+
+    <div class="sm-welcome" id="smWelcome" hidden>
+      <span id="smWelcomeText">Welcome to Super Muse</span>
+      <button type="button" class="sm-btn" id="smLogout">Log out</button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="9" width="3" height="6" rx="1.5" fill="#08080a"/>
+          <rect x="7" y="4" width="3" height="16" rx="1.5" fill="#08080a"/>
+          <rect x="12" y="7" width="3" height="10" rx="1.5" fill="#08080a"/>
+          <rect x="17" y="2" width="3" height="20" rx="1.5" fill="#08080a"/>
+        </svg>
+      </div>
+      <h1>MUSE<span class="slash">/</span><span class="outline">TUNES</span></h1>
+      <p class="tagline">Muse AI · Creator Pack 1 &nbsp;·&nbsp; <b>License-free kids tunes</b> &nbsp;·&nbsp; for content creators</p>
+    </div>
+    <div class="on-air">
+      <div class="on-air-top"><span class="dot"></span> Pack 1 live</div>
+      <div class="vu" id="vu"></div>
+      <div class="clock" id="clock">00:00:00</div>
+    </div>
+  </header>
+
+  <nav class="rail">
+    <a href="#" class="active">Pack 1</a>
+    <a href="#moods">Moods</a>
+    <a href="#tracklist">Tunes</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#license">License</a>
+    <span class="spacer"></span>
+    <a href="#pricing" class="cta">Get Pack 1</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-ghost" aria-hidden="true">TUNES</div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><img class="hero-friend floaty" src="assets/cute-sun.png" alt="Smiling sun" style="width:64px;height:64px"> For YouTube — fun kids tunes, made to be used ☀️</div>
+        <h2>
+          DROP IT IN. 🎵<br>
+          <span class="pink">NO CLAIM.</span><br>
+          <span class="outline">KEEP THE MONEY.</span>
+        </h2>
+        <p>
+          Music for your YouTube videos and YouTube Shorts. 5 original kids tunes, made locally with <b>no samples, no third-party loops</b> — so the license is actually clean.
+          Drop a track under your YouTube video, monetize that video, and keep your revenue. We will not Content ID you on YouTube.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-fill" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">▶ Get Pack 1</button>
+          <button class="btn" onclick="playTrack(0)">▶ Play Happy Playtime</button>
+          <button class="btn" id="dimBtn" type="button">🌙 Dim the lights</button>
+        </div>
+        <div class="hero-stats">
+          <div><span class="n">5</span><span class="l">Tunes</span></div>
+          <div><span class="n">15</span><span class="l">Files</span></div>
+          <div><span class="n">1</span><span class="l">License</span></div>
+          <div><span class="n">0</span><span class="l">Content ID claims</span></div>
+        </div>
+      </div>
+      <div class="disc-wrap">
+        <img class="disc-friend left floaty" src="assets/note-bounce.gif" alt="Bouncing music note">
+        <img class="disc-friend right floaty" src="assets/star-dance.gif" alt="Dancing star">
+        <div class="orbit"></div>
+        <div class="disc-rotator" id="discRotator"><div class="disc" id="disc" role="button" tabindex="0" aria-label="Spinning record — tap to play or pause, drag to spin"><div class="disc-label">MUSE</div></div></div>
+        <div class="disc-caption">Now playing —<br><b>🎵 YouTube · Happy Playtime</b></div>
+        <div class="disc-hint">👆 Tap the record to play · Drag it to spin</div>
+      </div>
+    </div>
+    <div class="spectrum" id="spectrum" aria-hidden="true"></div>
+  </section>
+
+
+
+  <!-- ================= CUTE FRIENDS ================= -->
+  <section id="friends" style="margin-top:44px">
+    <div class="sec-head">
+      <span class="idx">▚ 01</span>
+      <h3>MEET THE CUTE FRIENDS 🌈</h3>
+      <span class="rule"></span>
+      <span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)">PNG · GIF · APNG</span>
+    </div>
+    <div class="friends">
+      <div class="friend"><img src="assets/cute-music-note.png" alt="Cute dancing music note"><b>Music Note</b><span>PNG · transparent</span></div>
+      <div class="friend"><img src="assets/cute-sun.png" alt="Cute smiling sun"><b>Sunny</b><span>PNG · transparent</span></div>
+      <div class="friend"><img src="assets/cute-rainbow.png" alt="Cute smiling rainbow"><b>Rainbow</b><span>PNG · transparent</span></div>
+      <div class="friend"><img src="assets/note-bounce.gif" alt="Bouncing music note animation"><b>Bouncing Note</b><span>GIF · animated</span></div>
+      <div class="friend"><img src="assets/star-dance.gif" alt="Dancing star animation"><b>Dancing Star</b><span>GIF · animated</span></div>
+      <div class="friend"><img src="assets/sun-wave.gif" alt="Waving sun animation"><b>Waving Sun</b><span>GIF · animated</span></div>
+      <div class="friend"><img src="assets/star-twinkle.apng" alt="Twinkling star animation"><b>Twinkle Star</b><span>APNG · animated transparent</span></div>
+      <div class="friend"><img src="assets/note-bounce.apng" alt="Bouncing note animation, transparent"><b>Bouncing Note</b><span>APNG · animated transparent</span></div>
+    </div>
+  </section>
+
+  <!-- ================= WHAT YOU'RE BUYING ================= -->
+  <section id="buying" style="margin-top:44px">
+    <div class="sec-head">
+      <span class="idx">▚ 02</span>
+      <h3>WHAT YOU'RE BUYING 🎁</h3>
+      <span class="rule"></span>
+      <span style="font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)">For YouTube</span>
+    </div>
+    <div class="panel card" style="padding:28px">
+      <p style="font-size:17px;line-height:1.7;max-width:820px">
+        <b style="color:var(--lime)">A music pack for YouTube creators.</b>
+        You buy 5 original kids tunes to play under your YouTube videos and YouTube Shorts —
+        happy, calm, epic, dance, and learning music — with a written license that says you are allowed to use them.
+        No copyright strike, no Content ID claim from us, no per-video fee.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px">
+        <div style="border:1px solid var(--line);padding:18px"><div style="font-family:var(--disp);font-size:26px">5 TUNES</div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:6px;line-height:1.7">Happy Playtime<br>Calm Bedtime<br>Epic Adventure<br>Bouncy Dance<br>Learning Focus</div></div>
+        <div style="border:1px solid var(--line);padding:18px"><div style="font-family:var(--disp);font-size:26px">15 FILES</div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:6px;line-height:1.7">Each tune in 3 cuts:<br>60-second loop<br>30-second cut<br>20-second ringtone</div></div>
+        <div style="border:1px solid var(--line);padding:18px"><div style="font-family:var(--disp);font-size:26px">1 LICENSE</div><div style="font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:6px;line-height:1.7">Use in YouTube videos<br>Monetize them<br>Show LICENSE.txt<br>to YouTube if flagged</div></div>
+      </div>
+      <p style="margin-top:20px;font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.08em;line-height:1.8">
+        WHO IT'S FOR: a YouTube creator making kids videos who needs background music that will not get their video claimed.<br>
+        WHO IT'S NOT FOR: anyone who wants to resell the music itself, or register it as their own.
+      </p>
+    </div>
+  </section>
+
+  <section id="moods">
+    <div class="sec-head">
+      <span class="idx">▚ 03</span>
+      <h3>MOODS — FOR YOUTUBE 🎨</h3>
+      <span class="rule"></span>
+      <a href="#tracklist">Hear them all ↗</a>
+    </div>
+    <div class="station-grid">
+      <a class="station" href="#tracklist" onclick="playTrack(0);return false;">
+        <span class="st-num">01</span><span class="st-name">😊 Happy Playtime</span>
+        <span class="st-desc">bright · upbeat · piano + strings</span>
+        <span class="st-bar"><i style="width:84%"></i></span>
+        <span class="st-live">● 60s loop · 30s cut · 20s ringtone</span>
+      </a>
+      <a class="station" href="#tracklist" onclick="playTrack(1);return false;">
+        <span class="st-num">02</span><span class="st-name">😴 Calm Bedtime</span>
+        <span class="st-desc">slow · soft · flute + strings</span>
+        <span class="st-bar"><i style="width:66%"></i></span>
+        <span class="st-live">● 60s loop · 30s cut · 20s ringtone</span>
+      </a>
+      <a class="station" href="#tracklist" onclick="playTrack(2);return false;">
+        <span class="st-num">03</span><span class="st-name">🚀 Epic Adventure</span>
+        <span class="st-desc">orchestra · builds every 5s</span>
+        <span class="st-bar"><i style="width:92%"></i></span>
+        <span class="st-live">● 60s loop · beat changes every 10s</span>
+      </a>
+      <a class="station" href="#tracklist" onclick="playTrack(3);return false;">
+        <span class="st-num">04</span><span class="st-name">💃 Bouncy Dance</span>
+        <span class="st-desc">fast · syncopated · bouncy drums</span>
+        <span class="st-bar"><i style="width:74%"></i></span>
+        <span class="st-live">● 60s loop · 30s cut · 20s ringtone</span>
+      </a>
+      <a class="station" href="#tracklist" onclick="playTrack(4);return false;">
+        <span class="st-num">05</span><span class="st-name">📚 Learning Focus</span>
+        <span class="st-desc">simple · gentle · piano + cello</span>
+        <span class="st-bar"><i style="width:52%"></i></span>
+        <span class="st-live">● 60s loop · 30s cut · 20s ringtone</span>
+      </a>
+      <a class="station" href="#license">
+        <span class="st-num">06</span><span class="st-name">📜 The License</span>
+        <span class="st-desc">use it · show it · stay cleared</span>
+        <span class="st-bar"><i style="width:100%"></i></span>
+        <span class="st-live">● Included in the pack · LICENSE.txt</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="main-grid">
+    <section id="tracklist">
+      <div class="sec-head" style="margin-top:44px">
+        <span class="idx">▚ 04</span>
+        <h3>TUNES — PACK 1 🎧</h3>
+        <span class="rule"></span>
+        <a href="#pricing">Get the pack ↗</a>
+      </div>
+      <div class="panel">
+        <div class="tracklist-head"><span>Made for YouTube — click a tune to play it</span><span><b>5</b> tunes</span></div>
+        <div class="track" data-i="0" data-src="assets/01-happy-playtime-60s.mp3" data-title="Happy Playtime — 60s loop">
+          <span class="track-num">01</span>
+          <span class="track-main"><span class="track-title">😊 Happy Playtime</span><span class="track-meta"><span class="author">Creator Pack 1</span><span>60s loop · MP3</span></span></span>
+          <span class="track-tag hot">PLAY</span><span class="track-stats">60s · 30s · 20s</span><span class="track-play">▶</span>
+        </div>
+        <div class="track" data-i="1" data-src="assets/02-calm-bedtime-60s.mp3" data-title="Calm Bedtime — 60s loop">
+          <span class="track-num">02</span>
+          <span class="track-main"><span class="track-title">😴 Calm Bedtime</span><span class="track-meta"><span class="author">Creator Pack 1</span><span>60s loop · MP3</span></span></span>
+          <span class="track-tag">CALM</span><span class="track-stats">60s · 30s · 20s</span><span class="track-play">▶</span>
+        </div>
+        <div class="track" data-i="2" data-src="assets/03-epic-adventure-60s.mp3" data-title="Epic Adventure — 60s loop">
+          <span class="track-num">03</span>
+          <span class="track-main"><span class="track-title">🚀 Epic Adventure — builds every 5s, beat changes every 10s</span><span class="track-meta"><span class="author">Creator Pack 1</span><span>60s loop · MP3</span></span></span>
+          <span class="track-tag live">EPIC</span><span class="track-stats">60s · 30s · 20s</span><span class="track-play">▶</span>
+        </div>
+        <div class="track" data-i="3" data-src="assets/04-bouncy-dance-60s.mp3" data-title="Bouncy Dance — 60s loop">
+          <span class="track-num">04</span>
+          <span class="track-main"><span class="track-title">💃 Bouncy Dance</span><span class="track-meta"><span class="author">Creator Pack 1</span><span>60s loop · MP3</span></span></span>
+          <span class="track-tag">DANCE</span><span class="track-stats">60s · 30s · 20s</span><span class="track-play">▶</span>
+        </div>
+        <div class="track" data-i="4" data-src="assets/05-learning-focus-60s.mp3" data-title="Learning Focus — 60s loop">
+          <span class="track-num">05</span>
+          <span class="track-main"><span class="track-title">📚 Learning Focus</span><span class="track-meta"><span class="author">Creator Pack 1</span><span>60s loop · MP3</span></span></span>
+          <span class="track-tag">FOCUS</span><span class="track-stats">60s · 30s · 20s</span><span class="track-play">▶</span>
+        </div>
+      </div>
+      <div style="margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;line-height:2">
+        Every tune also comes as a 30-second cut and a 20-second ringtone — download any file:<br>
+        <span style="text-transform:none;letter-spacing:0">
+          😊 Happy Playtime — <a href="assets/01-happy-playtime-60s.mp3" download style="color:var(--lime);text-decoration:underline">60s</a> · <a href="assets/01-happy-playtime-30s.mp3" download style="color:var(--lime);text-decoration:underline">30s</a> · <a href="assets/01-happy-playtime-ringtone-20s.mp3" download style="color:var(--lime);text-decoration:underline">ringtone 20s</a><br>
+          😴 Calm Bedtime — <a href="assets/02-calm-bedtime-60s.mp3" download style="color:var(--lime);text-decoration:underline">60s</a> · <a href="assets/02-calm-bedtime-30s.mp3" download style="color:var(--lime);text-decoration:underline">30s</a> · <a href="assets/02-calm-bedtime-ringtone-20s.mp3" download style="color:var(--lime);text-decoration:underline">ringtone 20s</a><br>
+          🚀 Epic Adventure — <a href="assets/03-epic-adventure-60s.mp3" download style="color:var(--lime);text-decoration:underline">60s</a> · <a href="assets/03-epic-adventure-30s.mp3" download style="color:var(--lime);text-decoration:underline">30s</a> · <a href="assets/03-epic-adventure-ringtone-20s.mp3" download style="color:var(--lime);text-decoration:underline">ringtone 20s</a><br>
+          💃 Bouncy Dance — <a href="assets/04-bouncy-dance-60s.mp3" download style="color:var(--lime);text-decoration:underline">60s</a> · <a href="assets/04-bouncy-dance-30s.mp3" download style="color:var(--lime);text-decoration:underline">30s</a> · <a href="assets/04-bouncy-dance-ringtone-20s.mp3" download style="color:var(--lime);text-decoration:underline">ringtone 20s</a><br>
+          📚 Learning Focus — <a href="assets/05-learning-focus-60s.mp3" download style="color:var(--lime);text-decoration:underline">60s</a> · <a href="assets/05-learning-focus-30s.mp3" download style="color:var(--lime);text-decoration:underline">30s</a> · <a href="assets/05-learning-focus-ringtone-20s.mp3" download style="color:var(--lime);text-decoration:underline">ringtone 20s</a>
+        </span>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="panel card" id="pricing">
+        <div class="card-title">Pricing — subscription only</div>
+        <div class="price">$5<small>/mo</small></div>
+        <div class="price-note">Creator · $49/year — save $11<br>New tunes added monthly</div>
+        <ul class="check">
+          <li>All 5 tunes, all cuts, all ringtones</li>
+          <li>License included — show it to YouTube</li>
+          <li>Videos published while subscribed stay cleared forever</li>
+          <li>Use in monetized videos — keep your revenue</li>
+        </ul>
+        <div style="margin-top:20px"><a class="btn btn-fill" href="#pricing" style="display:block;text-align:center">Get Pack 1</a></div>
+        <p style="margin-top:14px;font-family:var(--mono);font-size:9.5px;color:var(--muted);line-height:1.7;letter-spacing:.06em">
+          MARKET CHECK, NOV 2026: Epidemic Sound $9.99/mo billed yearly, Artlist $9.99–$16.60/mo billed yearly. Pack 1 undercuts them.
+        </p>
+      </div>
+
+      <div class="panel card" id="license">
+        <div class="card-title">License — what you get</div>
+        <div class="info-list">
+          <div class="info-row"><span>Use in videos</span><span class="up">Yes</span></div>
+          <div class="info-row"><span>Monetized videos</span><span class="up">Yes</span></div>
+          <div class="info-row"><span>Content ID claim</span><span class="up">None from us</span></div>
+          <div class="info-row"><span>Resell / re-upload music</span><span>No</span></div>
+          <div class="info-row"><span>Register as your own</span><span>No</span></div>
+          <div class="info-row"><span>License file</span><span>LICENSE.txt</span></div>
+        </div>
+        <p style="margin-top:16px;font-size:13px;color:#b9b9c4;line-height:1.7">
+          If YouTube flags a video, show LICENSE.txt + your receipt. Keep both.
+          Full terms are in <a href="assets/LICENSE.txt" download style="color:var(--lime);text-decoration:underline">LICENSE.txt</a> — download it and keep it with your receipt.
+        </p>
+      </div>
+
+      <div class="panel card">
+        <div class="card-title">How it works</div>
+        <div class="info-list">
+          <div class="info-row"><span>1 · Subscribe</span><span>Monthly</span></div>
+          <div class="info-row"><span>2 · Download</span><span>15 MP3s</span></div>
+          <div class="info-row"><span>3 · Upload to YouTube</span><span>Loop it</span></div>
+          <div class="info-row"><span>4 · Stay cleared</span><span class="up">Forever*</span></div>
+        </div>
+        <p style="margin-top:12px;font-family:var(--mono);font-size:9.5px;color:var(--muted);line-height:1.7">*For videos published while subscribed.</p>
+      </div>
+    </aside>
+  </div>
+
+
+
+  <footer>
+    <span>© 2026 Creator Pack 1 · License-free kids tunes for YouTube</span>
+    <div class="footer-links">
+      <a href="#license">License</a>
+      <a href="#tracklist">Tunes</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+  </footer>
+
+  <!-- ================= FINALE — GLOW ================= -->
+  <section class="finale">
+    <div class="finale-disc" id="finaleDisc" role="button" tabindex="0" aria-label="Glowing record — tap to play"><span>MUSE</span></div>
+    <h3>✨ Keep the music playing ✨</h3>
+    <p>That glow is the last thing on the page — tap the record above and it plays Happy Playtime for your next YouTube video.</p>
+    <div class="hero-cta" style="justify-content:center">
+      <button class="btn btn-fill" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">▶ Get Pack 1</button>
+    </div>
+  </section>
+</div>
+
+<audio id="audio" preload="metadata"></audio>
+<div id="lightsOverlay" aria-hidden="true"></div>
+<div class="playerbar">
+  <button class="pb-btn" id="pbBtn" aria-label="Play">▶</button>
+  <div class="pb-info">
+    <span class="pb-label">Now playing — Pack 1</span>
+    <span class="pb-title" id="pbTitle">Happy Playtime — 60s loop</span>
+  </div>
+  <div class="pb-progress" id="pbProgress"><i id="pbFill"></i></div>
+  <span class="pb-time" id="pbTime">00:00 / 01:00</span>
+  <span class="pb-live">License-free</span>
+</div>
+
+<script>
+(function () {
+  var spectrum = document.getElementById('spectrum');
+  for (var i = 0; i < 58; i++) {
+    var b = document.createElement('i');
+    b.style.animationDelay = (i * 0.032).toFixed(3) + 's';
+    b.style.animationDuration = (0.75 + Math.random() * 0.9).toFixed(2) + 's';
+    b.style.opacity = (0.45 + Math.random() * 0.55).toFixed(2);
+    spectrum.appendChild(b);
+  }
+  var vu = document.getElementById('vu');
+  for (var j = 0; j < 14; j++) {
+    var bar = document.createElement('i');
+    bar.style.animationDelay = (j * 0.07).toFixed(2) + 's';
+    bar.style.animationDuration = (0.55 + Math.random() * 0.7).toFixed(2) + 's';
+    bar.style.background = j > 10 ? 'var(--magenta)' : 'var(--lime)';
+    vu.appendChild(bar);
+  }
+  var clock = document.getElementById('clock');
+  function tick() { clock.textContent = new Date().toLocaleTimeString('en-GB'); }
+  tick(); setInterval(tick, 1000);
+
+  /* Real player — plays the actual Pack 1 MP3s in assets/ */
+  var audio = document.getElementById('audio');
+  var pbBtn = document.getElementById('pbBtn');
+  var pbTitle = document.getElementById('pbTitle');
+  var pbFill = document.getElementById('pbFill');
+  var pbTime = document.getElementById('pbTime');
+  var tracks = Array.prototype.slice.call(document.querySelectorAll('.track'));
+  var current = -1;
+  function fmt(s){ if(!isFinite(s)) return '00:00'; var m=Math.floor(s/60), ss=Math.floor(s%60); return (m<10?'0':'')+m+':'+(ss<10?'0':'')+ss; }
+  function playTrack(i){
+    var t = tracks[i]; if(!t) return;
+    var src = t.getAttribute('data-src');
+    if (current !== i) { audio.src = src; pbTitle.textContent = t.getAttribute('data-title'); current = i; }
+    audio.play().catch(function(){ pbTitle.textContent = 'That tune could not load — check your connection and tap again.'; });
+    pbBtn.textContent = '❚❚';
+  }
+  window.playTrack = playTrack;
+  tracks.forEach(function(t, i){
+    t.addEventListener('click', function(e){ e.preventDefault(); if(current===i && !audio.paused){ audio.pause(); pbBtn.textContent='▶'; } else { playTrack(i); } });
+  });
+  pbBtn.addEventListener('click', function(){
+    if (audio.paused) { if(current<0) playTrack(0); else audio.play(); pbBtn.textContent='❚❚'; }
+    else { audio.pause(); pbBtn.textContent='▶'; }
+  });
+  audio.addEventListener('timeupdate', function(){
+    if(audio.duration){ pbFill.style.width = (audio.currentTime/audio.duration*100)+'%'; pbTime.textContent = fmt(audio.currentTime)+' / '+fmt(audio.duration); }
+  });
+  audio.addEventListener('ended', function(){ pbBtn.textContent='▶'; pbFill.style.width='0%'; });
+
+  /* --- Interactive spinning record --- */
+  var disc = document.getElementById('disc');
+  var rotator = document.getElementById('discRotator');
+  var finaleDisc = document.getElementById('finaleDisc');
+  var dimBtn = document.getElementById('dimBtn');
+  var manualDim = false;
+  function setDim(on){ document.body.classList.toggle('lights-dim', on); if(dimBtn) dimBtn.textContent = on ? '☀️ Lights up' : '🌙 Dim the lights'; }
+  if(dimBtn) dimBtn.addEventListener('click', function(){ manualDim = !document.body.classList.contains('lights-dim'); setDim(manualDim); });
+  function togglePlay(){
+    if (audio.paused) { if(current<0) playTrack(0); else audio.play(); pbBtn.textContent='❚❚'; disc.classList.add('playing'); setDim(true); }
+    else { audio.pause(); pbBtn.textContent='▶'; disc.classList.remove('playing'); if(!manualDim) setDim(false); }
+  }
+  audio.addEventListener('ended', function(){ disc.classList.remove('playing'); if(!manualDim) setDim(false); });
+  // drag to spin
+  var dragging=false, moved=0, lastAngle=0, rot=0;
+  function angleFromCenter(e){ var r=rotator.getBoundingClientRect(); return Math.atan2(e.clientY-(r.top+r.height/2), e.clientX-(r.left+r.width/2))*180/Math.PI; }
+  rotator.addEventListener('pointerdown', function(e){ dragging=true; moved=0; lastAngle=angleFromCenter(e); rotator.setPointerCapture(e.pointerId); });
+  rotator.addEventListener('pointermove', function(e){
+    if(!dragging) return;
+    var a=angleFromCenter(e), d=a-lastAngle;
+    if(d>180) d-=360; if(d<-180) d+=360;
+    moved+=Math.abs(d); rot+=d; lastAngle=a;
+    rotator.style.transform='rotate('+rot+'deg)';
+  });
+  function endDrag(e){ if(!dragging) return; dragging=false; if(moved<6) togglePlay(); }
+  rotator.addEventListener('pointerup', endDrag);
+  rotator.addEventListener('pointercancel', function(){ dragging=false; });
+  disc.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); togglePlay(); } });
+  if(finaleDisc) finaleDisc.addEventListener('click', function(){ togglePlay(); });
+  document.getElementById('pbProgress').addEventListener('click', function(e){
+    var r=this.getBoundingClientRect(); if(audio.duration){ audio.currentTime = (e.clientX-r.left)/r.width*audio.duration; }
+  });
+})();
+</script>
+<script>
+(function(){
+  var actions=document.getElementById('smActions');
+  var loginPanel=document.getElementById('smLoginPanel');
+  var signupPanel=document.getElementById('smSignupPanel');
+  var welcome=document.getElementById('smWelcome');
+  var welcomeText=document.getElementById('smWelcomeText');
+  if(!actions||!loginPanel||!signupPanel) return;
+  function showButtons(){ loginPanel.hidden=true; signupPanel.hidden=true; welcome.hidden=true; actions.hidden=false; }
+  function showLogin(){ actions.hidden=true; welcome.hidden=true; signupPanel.hidden=true; loginPanel.hidden=false; var f=document.getElementById('smLoginEmail'); if(f) f.focus(); }
+  function showSignup(){ actions.hidden=true; welcome.hidden=true; loginPanel.hidden=true; signupPanel.hidden=false; var f=document.getElementById('smSignupName'); if(f) f.focus(); }
+  function gate(ageId,termsId,btnId){
+    var age=document.getElementById(ageId), terms=document.getElementById(termsId), btn=document.getElementById(btnId);
+    function upd(){ btn.disabled=!(age.checked&&terms.checked); }
+    age.addEventListener('change',upd); terms.addEventListener('change',upd); upd();
+    return upd;
+  }
+  var resetLoginGate=gate('smLoginAge','smLoginTerms','smLoginSubmit');
+  var resetSignupGate=gate('smSignupAge','smSignupTerms','smSignupSubmit');
+  document.getElementById('smShowLogin').addEventListener('click',showLogin);
+  document.getElementById('smShowSignup').addEventListener('click',showSignup);
+  document.getElementById('smCloseLogin').addEventListener('click',showButtons);
+  document.getElementById('smCloseSignup').addEventListener('click',showButtons);
+  document.getElementById('smToSignup').addEventListener('click',showSignup);
+  document.getElementById('smToLogin').addEventListener('click',showLogin);
+  function signedIn(label,email){
+    loginPanel.hidden=true; signupPanel.hidden=true; actions.hidden=true;
+    welcomeText.textContent=label+(email?(' — '+email):'');
+    welcome.hidden=false;
+  }
+  document.getElementById('smLoginForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('smLoginEmail').value.trim();
+    var pw=document.getElementById('smLoginPassword').value;
+    var msg=document.getElementById('smLoginMsg');
+    if(!email||!pw){ msg.textContent='Enter your email and password to log in.'; msg.classList.add('show'); return; }
+    signedIn('Welcome back to Super Muse',email);
+  });
+  document.getElementById('smSignupForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('smSignupName').value.trim();
+    var email=document.getElementById('smSignupEmail').value.trim();
+    var pw=document.getElementById('smSignupPassword').value;
+    var msg=document.getElementById('smSignupMsg');
+    if(!name||!email||!pw){ msg.textContent='Fill in your name, email, and password to create your account.'; msg.classList.add('show'); return; }
+    signedIn('Welcome to Super Muse, '+name,email);
+  });
+  document.getElementById('smLogout').addEventListener('click',function(){
+    document.getElementById('smLoginForm').reset();
+    document.getElementById('smSignupForm').reset();
+    resetLoginGate(); resetSignupGate();
+    var lm=document.getElementById('smLoginMsg'); lm.textContent=''; lm.classList.remove('show');
+    var sm=document.getElementById('smSignupMsg'); sm.textContent=''; sm.classList.remove('show');
+    showButtons();
+  });
+})();
+</script>
+</body>
+</html>

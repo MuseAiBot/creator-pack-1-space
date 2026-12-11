@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use creator-pack-1-space, please cite it as below."
+type: software
+title: creator-pack-1-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Creator Pack 1: 5 original, license-free kids tunes for content creators (60s loops, 30s cuts, 20s ringtone..."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/creator-pack-1-space"
+url: "https://museaibot.github.io/creator-pack-1-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot

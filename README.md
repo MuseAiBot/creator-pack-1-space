@@ -1,3 +1,5 @@
+> Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
+
 # Creator Pack 1
 
 ![Creator Pack 1 Space](assets/hero.svg)

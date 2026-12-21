@@ -2,8 +2,6 @@
 
 # Creator Pack 1
 
-![Creator Pack 1 Space](assets/hero.svg)
-
 
 Backup snapshot of the Muse space `creator-pack-1`, saved **Dec 10, 2026**.
 
